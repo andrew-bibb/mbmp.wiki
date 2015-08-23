@@ -5,6 +5,7 @@ At the moment there is no separate client to query or control _MBMP_ so if you w
 
 ### Examples:
 * If you wish to query the current stream for the uri
+
 `dbus-send --print-reply --session --dest=org.mbmp /agent org.mbmp.IPC.getUri`
 // and save to a bash variable
 //a=$(dbus-send --print-reply=literal --session --dest=org.mbmp /agent org.mbmp.IPC.getUri)
