@@ -7,8 +7,8 @@ At the moment there is no separate client to query or control _MBMP_ so if you w
 * If you wish to query the current stream for the uri:  
 `dbus-send --print-reply --session --dest=org.mbmp /agent org.mbmp.IPC.getUri`
 
-* Query the stream and save the result to a BASH variable:  
+* Query the stream for the uri and save the result to a BASH variable:  
 `uri=$(dbus-send --print-reply=literal --session --dest=org.mbmp /agent org.mbmp.IPC.getUri)`
 
-* To send a command:  
+* To send a command to jump to the next item in the playlist:  
 `dbus-send --print-reply --session --dest=org.mbmp /agent org.mbmp.IPC.playlistNext`
