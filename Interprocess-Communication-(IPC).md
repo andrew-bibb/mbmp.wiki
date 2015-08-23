@@ -2,10 +2,12 @@ _MBMP_ provides a DBus based means of communicating with it.  Using the IPC inte
 
 At the moment there is no separate client to query or control _MBMP_ so if you wish to try it out using _dbus-send_ will be your best bet.  Example _dbus-send_ commands are at the bottom of this page.
 
-### Agent hierachy
+### Agent DBus Hierachy
 Service: `org.mbmp`  
 Interface: `org.mbmp.IPC`  
 Ojbect Path: `/agent`
+
+Methods
 
 ### Examples:
 * If you wish to query the current stream for the uri:  
