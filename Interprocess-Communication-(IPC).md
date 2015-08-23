@@ -8,6 +8,31 @@ Interface: `org.mbmp.IPC`
 Ojbect Path: `/agent`
 
 ####Methods
+* void stopPlayer()  
+Will stop the player.
+
+* void playPause()  
+Will toggle between play and pause.
+
+* void playlistNext()  
+Will jump to the next item in the playlist.
+
+* void playlistBack()  
+Will jump to the previous item in the playlist.
+
+* int getSequence()  
+Will return the sequence number of the currently playing item. Sequence numbers are typically a record of the track number on the original album or CD.
+
+* string getUri()  
+Returns the uri of the currently playing item.  This is typically the file path and name.
+
+* string getArtist()  
+Returns the artist entry from the tags contained in the currently playing item.
+
+* string getTitle()  
+Returns the title entry from the tags contained in the currently playing item.
+
+* 
 
 ### Examples:
 * If you wish to query the current stream for the uri:  
