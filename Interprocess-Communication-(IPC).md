@@ -7,7 +7,7 @@ Service: `org.mbmp`
 Interface: `org.mbmp.IPC`  
 Ojbect Path: `/agent`
 
-Methods
+####Methods
 
 ### Examples:
 * If you wish to query the current stream for the uri:  
