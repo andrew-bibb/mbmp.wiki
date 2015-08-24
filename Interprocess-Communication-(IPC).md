@@ -41,11 +41,7 @@ Signal is sent whenever a new playlist item starts playing.  The dict contains a
 
 ### Examples:
 * If you wish to query the current stream for the uri:  
-`dbus-send  
---print-reply  
---session  
---dest=org.mbmp  
-/agent org.mbmp.IPC.getUri`
+`dbus-send --print-reply --session --dest=org.mbmp /agent org.mbmp.IPC.getUri`
 
 * Query the stream for the uri and save the result to a BASH variable:  
 `uri=$(dbus-send --print-reply=literal --session --dest=org.mbmp /agent org.mbmp.IPC.getUri)`
