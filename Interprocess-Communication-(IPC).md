@@ -32,7 +32,12 @@ Returns the artist entry from the tags contained in the currently playing item.
 * string getTitle()  
 Returns the title entry from the tags contained in the currently playing item.
 
-* 
+* uint64 getDuration()
+Returns the duration of the current stream in seconds.
+
+####Signals
+* dict trackChanged()  
+Signal is sent whenever a new playlist item starts playing.  The dict contains all properties which can be retireved from the new item. 
 
 ### Examples:
 * If you wish to query the current stream for the uri:  
