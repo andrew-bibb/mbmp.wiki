@@ -5,7 +5,7 @@ At the moment there is no separate client to query or control _MBMP_, so if you 
 ### DBus Hierachy
 Service: `org.mbmp`  
 Interface: `org.mbmp.IPC`  
-Ojbect Path: `/agent`
+Object Path: `/agent`
 
 ####Methods
 * void stopPlayer()  
@@ -37,7 +37,7 @@ Returns the duration of the current stream in seconds.
 
 ####Signals
 * dict trackChanged()  
-Signal is sent whenever a new playlist item starts playing.  The dict contains all properties which can be retireved from the new item. 
+Signal is sent whenever a new playlist item starts playing.  The dict contains all properties which can be retrieved from the new item. 
 
 ### Examples:
 * If you wish to query the current stream for the uri:  
