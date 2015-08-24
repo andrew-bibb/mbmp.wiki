@@ -32,7 +32,7 @@ Returns the artist entry from the tags contained in the currently playing item.
 * string getTitle()  
 Returns the title entry from the tags contained in the currently playing item.
 
-* int64 getDuration()
+* int64 getDuration()  
 Returns the duration of the current stream in seconds.
 
 ####Signals
