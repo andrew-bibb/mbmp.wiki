@@ -2,7 +2,7 @@ _MBMP_ registers an object on the DBus session bus to provide a software means o
 
 At the moment there is no separate client to query or control _MBMP_, so if you wish to try it out using _dbus-send_ will be your best bet.  Example _dbus-send_ commands are at the bottom of this page.
 
-### Agent DBus Hierachy
+### DBus Hierachy
 Service: `org.mbmp`  
 Interface: `org.mbmp.IPC`  
 Ojbect Path: `/agent`
