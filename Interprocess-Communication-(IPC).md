@@ -52,7 +52,7 @@ The artist entry from the tags contained in the currently playing item.
 * string title (readonly)  
 The title entry from the tags contained in the currently playing item.
 
-* int64 duration (redonly)
+* int64 duration (readonly)
 The duration of the current stream in seconds.
 
 ### Examples:
