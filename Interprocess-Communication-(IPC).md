@@ -39,6 +39,22 @@ Returns the duration of the current stream in seconds.
 * dict trackChanged()  
 Signal is sent whenever a new playlist item starts playing.  The dict contains all properties which can be retrieved from the new item. 
 
+####Properties
+* int sequence (readonly)  
+Sequence or track number on the original album or CD.
+
+* string uri (readonly)  
+The uri of the currently playing item.  This is typically the file path and name.
+
+* string artist (readonly)  
+The artist entry from the tags contained in the currently playing item.
+
+* string title (readonly)  
+The title entry from the tags contained in the currently playing item.
+
+* int64 duration (redonly)
+The duration of the current stream in seconds.
+
 ### Examples:
 * If you wish to query the current stream for the uri:  
 `dbus-send --print-reply --session --dest=org.mbmp /agent org.mbmp.IPC.getUri`
