@@ -8,54 +8,54 @@ Interface: `org.mbmp.IPC`
 Object Path: `/agent`
 
 ####Methods
-* void stopPlayer()  
+* **void** stopPlayer()  
 Will stop the player.
 
-* void playPause()  
+* **void** playPause()  
 Will toggle between play and pause.
 
-* void playlistNext()  
+* **void** playlistNext()  
 Will jump to the next item in the playlist.
 
-* void playlistBack()  
+* **void** playlistBack()  
 Will jump to the previous item in the playlist.
 
-* int32 getSequence()  
+* **int32** getSequence()  
 Will return the sequence number of the currently playing item. Sequence numbers are typically a record of the track number on the original album or CD.
 
-* string getUri()  
+* **string** getUri()  
 Returns the uri of the currently playing item.  This is typically the file path and name.
 
-* string getArtist()  
+* **string** getArtist()  
 Returns the artist entry from the tags contained in the currently playing item.
 
-* string getTitle()  
+* **string** getTitle()  
 Returns the title entry from the tags contained in the currently playing item.
 
-* int32 getDuration()  
+* **int32** getDuration()  
 Returns the duration of the current stream in seconds.
 
-* dict getProperties()
+* **dict** getProperties()
 Returns a dict containing all properties for the currently playing item.
 
 ####Signals
-* dict trackChanged()  
+* **dict** trackChanged()  
 Signal is sent whenever a new playlist item starts playing.  The dict contains all properties which can be retrieved from the new item. 
 
 ####Properties
-* int sequence (readonly)  
+* **int32** sequence (readonly)  
 Sequence or track number on the original album or CD.
 
-* string uri (readonly)  
+* **string** uri (readonly)  
 The uri of the currently playing item.  This is typically the file path and name.
 
-* string artist (readonly)  
+* **string** artist (readonly)  
 The artist entry from the tags contained in the currently playing item.
 
-* string title (readonly)  
+* **string** title (readonly)  
 The title entry from the tags contained in the currently playing item.
 
-* int64 duration (readonly)  
+* **int32** duration (readonly)  
 The duration of the current stream in seconds.
 
 ### Examples:
