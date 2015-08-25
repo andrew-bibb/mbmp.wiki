@@ -1,4 +1,4 @@
-If your sound system is ALSA Stereo and you have trouble hearing sound from DVD's with 5.1 theater sound you need to downmix the audio.  This is not something you do in _MBMP_, rather handle the downmix with _ALSA_. There are two ways to accomplish this, and both require you to create this file: `/etc/asound.conf`.
+If your sound system is ALSA Stereo and you have trouble hearing sound from DVD's with 5.1 theater sound you need to downmix the audio.  This is not something you do in MBMP, rather handle the downmix with ALSA. There are two ways to accomplish this, and both require you to create this file: `/etc/asound.conf`.
 
 * **Method 1 - Use vdownmix plugin** (Arch Linux package alsa-plugins).  
 Add the following lines to the `asound.conf` file:
