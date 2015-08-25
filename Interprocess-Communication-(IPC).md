@@ -1,6 +1,6 @@
 MBMP registers an object on the DBus session bus to provide a software means of communication.  The interface is built in and you do not need to do anyting to enable it.  Using the IPC interface you may query the program about the currently playing media and you may also control the player remotely.  Currently the query and control functions are somewhat limited in scope, and actually we are looking for people to submit ideas as to what they would like to be able to do with the IPC interface.  If there is something you'd like to see in the interface please open up an issue on it.
 
-At the moment there is no separate client to query or control MBMP, so if you wish to try it out using dbus-send will be your best bet.  Example _dbus-send_ commands are at the bottom of this page.
+At the moment there is no separate client to query or control MBMP, so if you wish to try it out using _dbus-send_ will be your best bet.  Example _dbus-send_ commands are at the bottom of this page.
 
 ### DBus Hierachy
 Service: `org.mbmp`  
