@@ -21,7 +21,7 @@ Will jump to the next item in the playlist.
 Will jump to the previous item in the playlist.
 
 * **int32** getSequence()  
-Will return the sequence number of the currently playing item. Sequence numbers are typically a record of the track number on the original album or CD.
+Will return the sequence number of the currently playing item. Sequence numbers are typically the track number on the original album or CD.
 
 * **string** getUri()  
 Returns the uri of the currently playing item.  This is typically the file path and name.
