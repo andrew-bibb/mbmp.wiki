@@ -1,4 +1,4 @@
-CMST uses icons from the _Nuvola_ theme for default icons.  It is also possible to use icons from an installed icon theme instead.  Even if there is no icon theme manager installed on your computer it is still possible to specify an icon theme.  This theme will be used provided it is present on your system.
+MBMP uses icons from the _Nuvola_ theme for default icons.  It is also possible to use icons from an installed icon theme instead.  Even if there is no icon theme manager installed on your computer it is still possible to specify an icon theme.  This theme will be used provided it is present on your system.
 
 ### Select an Icon Theme
 To select an icon theme you may either supply the **-i (--icon-theme)** option on the command line, or place a check the **Icon Theme** check box in the **Preferences** dialog.  If you have an icon theme manager on your system and you have used it to define a system wide icon theme that is all you need to do.  
@@ -18,7 +18,7 @@ The icon definition file ships with definitions for the _gnome_ and _oxygen_ the
 
     ~/.config/mbmp/mbmp.icon
 
-If this file becomes corrupted by editing or by other means is can be regenerated simply by deleting it, then stopping and starting CMST.
+If this file becomes corrupted by editing or by other means is can be regenerated simply by deleting it, then stopping and starting MBMP.
  
 ### Icon Selection
 Icon selections at runtime are as follows:
@@ -30,7 +30,7 @@ If the **-i (--icon-theme)** command line switch or the **preferences** settings
 
 1. Freedesktop.org name.
 
-1. Resource location as specified in the  `cmst.icon` file.
+1. Resource location as specified in the  `mbmp.icon` file.
 
 1. Hard coded internal (Nuvola) icon.
 
