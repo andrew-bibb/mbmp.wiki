@@ -38,9 +38,21 @@ Returns the duration of the current stream in seconds.
 * **dict** getProperties()
 Returns a dict containing all properties for the currently playing item.
 
+* **int32** getState()
+Returns an integer representing the state the GStreamer playbin element is in.  Integers are the GStreamer GstState enum.
+
+* **bool** isPlaying()  
+Returns true if MBMP is currently playing, false otherwise.
+
+* **bool** isPaused()  
+Returns true if MBMP is currently paused, false otherwise.
+
 ####Signals
 * **dict** trackChanged()  
 Signal is sent whenever a new playlist item starts playing.  The dict contains all properties which can be retrieved from the new item. 
+
+* **int32** stateChanged()  
+Signal is sent whenever the MBMP playbin element changes state.  The int represents the state as a GStreamer GstState enum.
 
 ####Properties
 * **int32** sequence (readonly)  
@@ -57,6 +69,9 @@ The title entry from the tags contained in the currently playing item.
 
 * **int32** duration (readonly)  
 The duration of the current stream in seconds.
+
+* **int32** state (readonly)  
+The current state of the MBMP playbin element. The int represents the state as a GStreamer GstState enum.
 
 ### Examples:
 * If you wish to query the current stream for the uri:  
