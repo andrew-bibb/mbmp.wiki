@@ -6,6 +6,7 @@ The file to define key binds is located in the user's home directory.  This file
 
 If for some reason the mbmp.keys file becomes corrupt, or you wish to revert back to the "as shipped" key binds, just delete the file and it will be regenerated first time you run MBMP again.
 
+### Special Handling for Shifted Keys
 The key accelerators are based on the QKeySequence class.  This may be a slight bit different from keybinding in other programs you might be familiar with.  Major differences are that for standard letter keys there is no case.  With a QKeySequence 'A' is the same as 'a'.
 
 The other difference comes in with shifted characters.  If you want a character that is only available by using the _Shift_ key you need to specify that with the QKeySequence.  For instance the QKeySequence for **?** would be **Shift+?**.  We find this inconvienent so we have provided special handling for these shifted characters. The config file contains this line at the end:
