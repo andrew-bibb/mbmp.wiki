@@ -20,6 +20,15 @@ Will jump to the next item in the playlist.
 * **void** playlistBack()  
 Will jump to the previous item in the playlist.
 
+* **void** toggleWrapMode()  
+When set this will cause the playlist to loop back to the beginning when it finishes playing the last entry in the list.  Setting this will also disable Consume Mode. Sending multiple times will toggle the mode between on and off.
+
+* **void** toggleConsumeMode()  
+When set this will cause the playlist to remove the media entry from the playlist when it is finished playing.  Setting this will also disable Wrap Mode. Sending multiple times will toggle the mode between on and off.
+
+* **void** toggleRandomMode()  
+When set this will cause the playlist select entries at random. Sending multiple times will toggle the mode between on and off.
+
 * **int32** getSequence()  
 Will return the sequence number of the currently playing item. Sequence numbers are typically the track number on the original album or CD.  A negative sequence number means that there was no corresponding value in the tags for the media.  
 
