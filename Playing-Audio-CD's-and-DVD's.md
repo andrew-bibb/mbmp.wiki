@@ -1,4 +1,4 @@
-To play optical disks it is necessary to tell MBMP which optical drive to read from.  There are several ways of doing that and they are described below.  If you only have a single optical drive in your system you do not need this section as MBMP will default to /dev/sr0.
+To play optical disks it is necessary to tell MBMP which optical drive to read from.  There are several ways of doing that which are described below.  **If you only have a single optical drive in your system you do not need this section as MBMP will default to /dev/sr0.**
 
 ## Specifying the Drive
 ### Command Line
