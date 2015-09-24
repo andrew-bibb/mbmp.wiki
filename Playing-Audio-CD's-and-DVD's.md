@@ -2,7 +2,7 @@ To play optical disks it is necessary to tell MBMP which optical drive to read f
 
 ## Specifying the Drive
 ### Command Line
-If you wish to specify the drive location from the command line use the -C for the Audio CD drive and -D for the DVD drive.  Format would be: `-C /dev/sr0` and `-D /dev/sr0`.  Replace /dev/sr0 with the path to the CD and DVD drives in your system.
+If you wish to specify the drive location from the command line use the -C command line option for the Audio CD drive and -D for the DVD drive.  Format would be: `-C /dev/sr0` and `-D /dev/sr0`.  Replace /dev/sr0 with the path to the CD and DVD drives in your system.
 
 ### From the Player Window
 On startup MBMP will scan your system looking for optical drives and will present the results in the selection boxes at the bottom of the GUI window.  Simply select the the proper drive for each.
