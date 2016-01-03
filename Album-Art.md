@@ -1,5 +1,5 @@
 ## Introduction
-Starting with the 2016.01.02 release **MusicBrainz** and the **CoverArtArchive** can be used by the program to provide tracklist data for Audio CD's and cover art.  Art is displayed in the Playlist when the _details_ checkbox is checked.  This feature may be disabled from _Settings_ by placing a check in the _Disable Internet_ checkbox.
+Starting with the 2016.01.02 release **MusicBrainz** and the **CoverArtArchive** can be used by the program to provide tracklist data for Audio CD's and cover art.  Art is displayed in the Playlist when the _details_ checkbox is checked.  This feature to go out on the internet to look for data may be disabled from _Settings_ by placing a check in the _Disable Internet_ checkbox.
 
 ### Audio CD's
 When playing an audio CD Gstreamer will return a **MusicBrainz** fingerprint of the CD contents.  A check is then made to see if the CD data has already been downloaded, and if not the fingerprint is used to query the **MusicBrainz** database.  If the query succeeds or if we already have the data the playlist entries are changed from generic (Track 1, Track 2, etc) to the actual song titles and additional track data is added to the playlist entry.  This data is available in the details pane or the tooltip popups.
