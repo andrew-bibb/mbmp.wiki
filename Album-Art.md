@@ -7,7 +7,7 @@ When playing an audio CD GStreamer will return a **MusicBrainz** fingerprint of 
 Next a check is made to see if we have the CD cover art saved locally, and if found it is displayed in the details section of the Playlist.  If not found a query is sent to **coverartarchive.org**. If the query succeeds the artwork is saved to disk and displayed in the details section of the Playlist.
 
 ### Media Files
-When a media file is played all tag information comes from the media file.  **Musicbrainz** is not queried for any of this.
+When a media file is played all tag information comes from the media file.  **MusicBrainz** is not queried for any of this.
 
 Album art is searched for in this order:    
 
