@@ -15,7 +15,7 @@ Album art is searched for in this order:
 
 2)  The directory containing the media file is searched for any file with these extensions: jpg, png, gif, jpeg, .bmp.  The first such file found is displayed as the album art.  This is commonly used for music libraries organized by album.  Each album directory would contain one media file for each track on the album and a single image file containing the album art.
 
-3)  Inside $XDG_DATA_HOME/mbmp/artwork. Searches are based on information contained in the media tag.  Preference is given to the **musizbrainz-albumid** tag, fallback is the **album** tag.
+3)  Inside $XDG_DATA_HOME/mbmp/artwork. Searches are based on information contained in the media tag.  Preference is given to the **musicbrainz-albumid** tag, fallback is the **album** tag.
 
 4)  If the **album** and **artist** tags can be read from the media file a query using this data is sent to **albumartarchive.org**.  If the query succeeds the artwork is saved to disk for future use and displayed in the details portion of the Playlist.
 
