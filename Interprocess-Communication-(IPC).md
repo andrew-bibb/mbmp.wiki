@@ -36,10 +36,13 @@ Will return the sequence number of the currently playing item. Sequence numbers 
 Returns the uri of the currently playing item.  This is typically the file path and name.
 
 * **string** getArtist()  
-Returns the artist entry from the tags contained in the currently playing item.
+Returns the artist entry from the tags contained in the current item in the playlist.
 
 * **string** getTitle()  
-Returns the title entry from the tags contained in the currently playing item.
+Returns the title entry from the tags contained in the current item in the playlist.
+
+* **string** getTrack()  
+Returns the track entry from the currently playing item.  Unlike the getTitle() method which reads from the playlist, this method returns the Track tag from the media stream (if there was one).  This could be different than the Title, particularly if listening to internet radio. 
 
 * **int32** getDuration()  
 Returns the duration of the current stream in seconds.
@@ -75,6 +78,9 @@ The artist entry from the tags contained in the currently playing item.
 
 * **string** title (readonly)  
 The title entry from the tags contained in the currently playing item.
+
+* **string** track (readonly)  
+The track entry from the tags contained in the currently playing item.
 
 * **int32** duration (readonly)  
 The duration of the current stream in seconds.
