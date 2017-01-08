@@ -54,7 +54,7 @@ Returns true if MBMP is currently stopped, false otherwise.
 `dbus-send --print-reply --session --dest=org.mpris.MediaPlayer2.mbmp /org/mpris/MediaPlayer2 org.mpris.MediaPlayer2.Player.getTitle`
 
 * Query the stream for the artist and save the result to a BASH variable:  
-`uri=$(dbus-send --print-reply=literal --session --dest=org.mpris.MediaPlayer2.mbmp /org/mpris/MediaPlayer2 org.mpris.MediaPlayer2.Player.getArtist)`
+`artist=$(dbus-send --print-reply=literal --session --dest=org.mpris.MediaPlayer2.mbmp /org/mpris/MediaPlayer2 org.mpris.MediaPlayer2.Player.getArtist)`
 
 * To send a command to jump to the next item in the playlist:  
 `dbus-send --print-reply --session --dest=org.mpris.MediaPlayer2.mbmp /org/mpris/MediaPlayer2 org.mpris.MediaPlayer2.Player.Next`
