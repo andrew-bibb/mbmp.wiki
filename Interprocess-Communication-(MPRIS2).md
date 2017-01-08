@@ -4,7 +4,7 @@ MBMP registers an object and two interfaces on the DBus session bus to provide a
 
 At the moment the only MPRIS client we know about is _playerctl_. It is also possible to use _dbus-send_ to control and query the media player. The documentation for the MPRIS2 specification is easy to find on the internet, and you should refer to that for basic controls (or use a utility such as _playerctl_).  You may also refer to the following page in the Arch Linux wiki which shows some additional _dbus-send_ commands and how to implement key bindings: https://wiki.archlinux.org/index.php/Spotify#D-Bus.  In each command just replace `spotify` with `mbmp` 
 
-We have implemented several additional commands on the **org.mpris.MediaPlayer2.Player** interface.  Parsing output from dbus is at best tedious and these additional commands make it much simpler to query MBMP from scripts using _dbus-send_.  We have listed these additional query methods below. If there is some other query or control function you would like to see in the interface please open up an issue on it.  Example _dbus-send_ commands are at the bottom of this page.
+We have implemented several additional commands on the **org.mpris.MediaPlayer2.Player** interface.  Parsing output from dbus is at best tedious and these additional commands make it much simpler to query MBMP from scripts using _dbus-send_.  We have listed these additional dbus methods below. If there is some other query or control function you would like to see in the interface please open up an issue on it.  Example _dbus-send_ commands are at the bottom of this page.
 
 ### Custom Command DBus Hierachy
 Service: `org.mpris.MediaPlayer2.mbmp`  
