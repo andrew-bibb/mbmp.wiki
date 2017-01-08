@@ -34,7 +34,7 @@ When set this will cause the playlist to remove the media entry from the playlis
 When set this will cause the playlist to wrap around the end.  This works at both the top and bottom of the playlist. Setting this will also disable Consume Mode. Sending multiple times will toggle the mode between on and off. To set or unset without toggling use the MPRIS2 LoopStatus property
 
 * **void** toggleRandomMode()  
-When set this will cause the playlist to go in a random fashion.  When not checked the playlist is processed in order. Sending multiple times will toggle the mode between on and off.  To set or unset without toggling use the MPRIS2 Shuffle property
+When set this will cause the playlist to process entries in a random fashion.  When not checked the playlist is processed in order. Sending multiple times will toggle the mode between on and off.  To set or unset without toggling use the MPRIS2 Shuffle property
 
 * **void** toggleDetailMode()  
 When set this will cause the playlist to display detail information about the current track.  Details are tag information and album art if it can be found. Sending multiple times will toggle the mode between on and off.
