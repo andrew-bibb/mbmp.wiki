@@ -60,4 +60,4 @@ Returns true if MBMP is currently stopped, false otherwise.
 `dbus-send --print-reply --session --dest=org.mpris.MediaPlayer2.mbmp /org/mpris/MediaPlayer2 org.mpris.MediaPlayer2.Player.Next`
 	
 
-* For a working example of how these commands can be used in a script to pipe media output and allow basic controls from the i3 bar refer to: https://github.com/andrew-bibb/dotfiles/blob/master/pseudohome/.config/i3status/i3_bar_1.sh
+* For a working example of how these commands can be used in a script to pipe media output and allow basic controls with a right and left mouse click from the i3 bar refer to: https://github.com/andrew-bibb/dotfiles/blob/master/pseudohome/.config/i3status/i3_bar_1.sh
