@@ -27,11 +27,27 @@ Returns the duration of the current stream in seconds.
 * **int32** getPositionInSeconds()  
 Returns the position in the current stream in seconds.
 
-* **void** toggleConsume()  
+* **void** toggleConsumeMode()  
 When set this will cause the playlist to remove the media entry from the playlist when it is finished playing.  Setting this will also disable Wrap Mode. Sending multiple times will toggle the mode between on and off.
+
+* **void** toggleWrapMode()  
+When set this will cause the playlist to wrap around the end.  This works at both the top and bottom of the playlist. Setting this will also disable Consume Mode. Sending multiple times will toggle the mode between on and off. To set or unset without toggling use the MPRIS2 LoopStatus property
+
+* **void** toggleRandomMode()  
+When set this will cause the playlist to go in a random fashion.  When not checked the playlist is processed in order. Sending multiple times will toggle the mode between on and off.  To set or unset without toggling use the MPRIS2 Shuffle property
+
+* **void** toggleDetailMode()  
+When set this will cause the playlist to display detail information about the current track.  Details are tag information and album art if it can be found. Sending multiple times will toggle the mode between on and off.
+
 
 * **bool** isPaused()  
 Returns true if MBMP is currently paused, false otherwise.
+
+* **bool** isPlaying()  
+Returns true if MBMP is currently playing, false otherwise.
+
+* **bool** isStopped()  
+Returns true if MBMP is currently stopped, false otherwise.
 
 ### Examples using dbus-send:
 * If you wish to query the current stream for the title:  
