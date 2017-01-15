@@ -1,4 +1,4 @@
-MBMP uses icons from the _Nuvola_ theme for default icons.  It is also possible to use icons from an installed icon theme instead.  Even if there is no icon theme manager installed on your computer it is still possible to specify an icon theme.  This theme will be used provided it is present on your system.
+MBMP uses icons from the _Awoken_ theme for default icons.  It is also possible to use icons from an installed icon theme instead.  Even if there is no icon theme manager installed on your computer it is still possible to specify an icon theme.  This theme will be used provided it is present on your system.
 
 ### Select an Icon Theme
 To select an icon theme you may either supply the **-i (--icon-theme)** option on the command line, or place a check the **Icon Theme** check box in the **Preferences** dialog.  If you have an icon theme manager on your system and you have used it to define a system wide icon theme that is all you need to do.  
