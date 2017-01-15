@@ -22,7 +22,7 @@ If this file becomes corrupted by editing or by other means is can be regenerate
  
 ### Icon Selection
 Icon selections at runtime are as follows:
-If the **-i (--icon-theme)** command line switch or **preferences** setting is not used then the resource name (hard coded Nuvola icon) specified in the `mbmp.icon` file will be used if it can be found.  If it cannot be found the icon actually hard coded in will be used.  This means that the user can specify a different resource in their own file, and if the resource exists it will be used.  
+If the **-i (--icon-theme)** command line switch or **preferences** setting is not used then the resource name (hard coded Awoken icon) specified in the `mbmp.icon` file will be used if it can be found.  If it cannot be found the icon actually hard coded in will be used.  This means that the user can specify a different resource in their own file, and if the resource exists it will be used.  
 
 If the **-i (--icon-theme)** command line switch or the **preferences** settings are used then icons are searched in the following order until one is found:
 
@@ -32,6 +32,6 @@ If the **-i (--icon-theme)** command line switch or the **preferences** settings
 
 1. Resource location as specified in the  `mbmp.icon` file.
 
-1. Hard coded internal (Nuvola) icon.
+1. Hard coded internal (Awoken) icon.
 
 It is not required that all entries shown above be present for each icon.  For instance we do not supply theme names for icons that have a Freedesktop.org name.  There is nothing stopping you from doing so, but as shipped we have structured the file to prefer the official Freedesktop.org name over a theme name.  
