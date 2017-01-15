@@ -13,7 +13,7 @@ Album art is searched for in this order:
 
 1)  Inside the media tag itself.
 
-2)  The directory containing the media file is searched for any file with these extensions: jpg, png, gif, jpeg, .bmp.  The first such file found is displayed as the album art.  This is commonly used for music libraries organized by album.  Each album directory would contain one media file for each track on the album and a single image file containing the album art.
+2)  The directory containing the media file is searched for any file with these extensions: jpg, png, gif, jpeg, bmp.  The first such file found is displayed as the album art.  This is commonly used for music libraries organized by album.  Each album directory would contain one media file for each track on the album and a single image file containing the album art.
 
 3)  Inside $XDG_DATA_HOME/mbmp/artwork. Searches are based on information contained in the media tag.  Preference is given to the **musicbrainz-albumid** tag, fallback is the **album** tag.
 
