@@ -34,4 +34,4 @@ If the **-i (--icon-theme)** command line switch or the **preferences** settings
 
 1. Hard coded internal (Awoken) icon.
 
-It is not required that all entries shown above be present for each icon.  For instance we do not supply theme names for icons that have a Freedesktop.org name.  There is nothing stopping you from doing so, but as shipped we have structured the file to prefer the official Freedesktop.org name over a theme name.  
+It is not required that all entries shown above be present for each icon.  For instance we do not supply theme names for icons that have a Freedesktop.org name.  There is nothing stopping you from doing so, but as shipped we have structured the file to prefer the theme name over the official Freedesktop.org name.  
