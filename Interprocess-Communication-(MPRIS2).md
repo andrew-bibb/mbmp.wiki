@@ -36,7 +36,7 @@ When set this will cause the playlist to wrap around the end.  This works at bot
 When set this will cause the playlist to process entries in a random fashion.  When not checked the playlist is processed in order. Sending multiple times will toggle the mode between on and off.  To set or unset without toggling use the MPRIS2 Shuffle property
 
 * **void** toggleDetailMode()  
-When set this will cause the playlist to display detail information about the current track.  Details are tag information and album art if it can be found. Sending multiple times will toggle the mode between on and off.
+When set this will cause the playlist to display detail information about the current track.  Details are a listing of all metadata tags associated with the current playlist item. Sending multiple times will toggle the mode between on and off.
 
 
 * **bool** isPaused()  
