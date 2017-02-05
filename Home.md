@@ -4,8 +4,7 @@
 
 * 2017.01.08 - Another January Release is Ready
 
-Well I've not been good about keeping this wiki page updated, but there has been a fair amount of upgrades over the past year. Features added include parsing URL's through youtube-dl (if you have it installed) and rewriting the IPC to be MPRIS2 compliant.  This means the MBMP can be controlled through any MPRIS client such as _playerctl_.
-
+Well I've not been good about keeping this wiki page updated, but there has been a fair amount of upgrades over the past year. Features added include parsing URL's through _youtube-dl_ (if you have it installed) and rewriting the IPC to be MPRIS2 compliant.  This means the MBMP can be controlled through any MPRIS client such as _playerctl_.  Also implemented is the ability to turn off DPMS and X screen blanking while playing.  
 
 * 2016.01.02 - January Release is Ready
 
