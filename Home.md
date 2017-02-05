@@ -2,7 +2,10 @@
 
 ## Announcements
 
-* 2017.01.02 - Another January Release is Ready
+* 2017.01.08 - Another January Release is Ready
+
+Well I've not been good about keeping this wiki page updated, but there has been a fair amount of upgrades over the past year. Features added include parsing URL's through youtube-dl (if you have it installed) and rewriting the IPC to be MPRIS2 compliant.  This means the MBMP can be controlled through any MPRIS client such as _playerctl_.
+
 
 * 2016.01.02 - January Release is Ready
 
