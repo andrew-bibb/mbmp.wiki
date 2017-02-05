@@ -2,6 +2,8 @@
 
 ## Announcements
 
+* 2017.01.02 - Another January Release is Ready
+
 * 2016.01.02 - January Release is Ready
 
 New release is available, details of what is new are on the release page.  Please see the September release note below if you've not already done this.  If you have done it then it is not necessary to repeat.  Configuration file md5 sums are now kept in the settings file, and when a change is made at our end a notification will popup informing you of that fact.  
